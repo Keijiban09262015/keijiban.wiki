@@ -24,5 +24,5 @@ Ruby、SQL、GIT(GitHub)的練習
 ## 成果物
 各自成品上傳、格式自訂
 
-- table製作用SQL
+- table製作用SQL ※文字檔(.txt之類)保存即可
 - ruby代碼
